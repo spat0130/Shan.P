@@ -86,7 +86,7 @@ export const timeline = [
   {
     id: 'aity',
     period: '2024',
-    title: 'Software Engineer Intern',
+    title: 'Software Engineer',
     place: 'Aity Inc, USA (remote)',
     text: 'Created AI training datasets, tested and iterated models, and led UI and brand design.'
   },
